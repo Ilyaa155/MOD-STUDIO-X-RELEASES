@@ -1,12 +1,12 @@
 {
   "product": "MOD STUDIO X",
   "channel": "stable",
-  "latest_version": "0.2.1",
+  "latest_version": "0.2.2",
   "minimum_supported_version": "0.2.0",
-  "release_date": "2026-12-19T05:53:41.905Z",
-  "download_url": "https://github.com/Ilyaa155/MOD-STUDIO-X-RELEASES/releases/download/v0.2.1/MOD-STUDIO-X-Setup-0.2.1.exe",
-  "sha256": "4aee2e918f0d226e31669db921de3f66f87add4766313c61e608b67885e73ad2",
-  "release_notes_url": "https://github.com/Ilyaa155/MOD-STUDIO-X-RELEASES/releases/tag/v0.2.1",
+  "release_date": "2026-12-19T07:28:09.769Z",
+  "download_url": "https://github.com/Ilyaa155/MOD-STUDIO-X-RELEASES/releases/download/v0.2.2/MOD-STUDIO-X-Setup-0.2.2.exe",
+  "sha256": "2008e256c3c56e405cc3c8fbc13a08cad1ae0cd647dbe660a604bfce97e89676",
+  "release_notes_url": "https://github.com/Ilyaa155/MOD-STUDIO-X-RELEASES/releases/tag/v0.2.2",
   "update_available": true,
-  "message": "MOD STUDIO X 0.2.1 is available."
+  "message": "MOD STUDIO X 0.2.2 is available."
 }
