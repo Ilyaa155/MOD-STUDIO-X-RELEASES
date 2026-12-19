@@ -1,0 +1,12 @@
+{
+  "product": "MOD STUDIO X",
+  "channel": "stable",
+  "latest_version": "0.2.0",
+  "minimum_supported_version": "0.2.0",
+  "release_date": null,
+  "download_url": null,
+  "sha256": null,
+  "release_notes_url": "https://github.com/Ilyaa155/MOD-STUDIO-X-RELEASES/releases",
+  "update_available": false,
+  "message": "Release feed initialized. No installer has been published yet."
+}
